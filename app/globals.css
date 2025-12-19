@@ -1,0 +1,599 @@
+/* Tailwind CSS v4 - Import base styles */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Custom dark mode variant */
+@custom-variant dark (&:is(.dark *));
+
+/* ClanPro Font Family - Complete Implementation */
+/* Thin (100) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProThin.TTF") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProThinIt.TTF") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Regular (400) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProRegular.TTF") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProItalic.TTF") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* News Variant (400) - Alternative regular */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProRgNews.TTF") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  font-feature-settings: "liga" on, "kern" on;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProRgItNews.TTF") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  font-feature-settings: "liga" on, "kern" on;
+}
+
+/* Medium (500) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProMedium.TTF") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProMediumIt.TTF") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold (700) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProBold.TTF") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProBoldIt.TTF") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Ultra (800) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProUltra.TTF") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProUltIt.TTF") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Black (900) */
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProBlk.TTF") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ClanPro";
+  src: url("/fonts/clan-pro/FFClanProBlkIt.TTF") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Web Fonts - ClanWeb Family */
+/* Book (400) - Regular weight */
+@font-face {
+  font-family: "ClanWeb";
+  src: url("/fonts/webfonts/ClanWeb-Book.eot"); /* IE9 Compat Modes */
+  src: url("/fonts/webfonts/ClanWeb-Book.eot?#iefix") format("embedded-opentype"),
+       url("/fonts/webfonts/ClanWeb-Book.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Web Fonts - ClanWebPro Family */
+/* Medium (500) */
+@font-face {
+  font-family: "ClanWebPro";
+  src: url("/fonts/webfonts/ClanWebPro-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Narrow Medium (500) */
+@font-face {
+  font-family: "ClanWebPro";
+  src: url("/fonts/webfonts/ClanWebPro-NarrMedium.eot"); /* IE9 Compat Modes */
+  src: url("/fonts/webfonts/ClanWebPro-NarrMedium.eot?#iefix") format("embedded-opentype"),
+       url("/fonts/webfonts/ClanWebPro-NarrMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: condensed;
+  font-display: swap;
+}
+
+/* Web Fonts - ClanScWeb Family (Small Caps) */
+/* Book (400) */
+@font-face {
+  font-family: "ClanScWeb";
+  src: url("/fonts/webfonts/ClanScWeb-Book.eot"); /* IE9 Compat Modes */
+  src: url("/fonts/webfonts/ClanScWeb-Book.eot?#iefix") format("embedded-opentype"),
+       url("/fonts/webfonts/ClanScWeb-Book.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-variant: small-caps;
+  font-display: swap;
+}
+
+/* Web Fonts - ClanScWebPro Family (Small Caps Pro) */
+/* Narrow Medium (500) */
+@font-face {
+  font-family: "ClanScWebPro";
+  src: url("/fonts/webfonts/ClanScWebPro-NarrMedium.eot"); /* IE9 Compat Modes */
+  src: url("/fonts/webfonts/ClanScWebPro-NarrMedium.eot?#iefix") format("embedded-opentype"),
+       url("/fonts/webfonts/ClanScWebPro-NarrMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: condensed;
+  font-variant: small-caps;
+  font-display: swap;
+}
+
+/* Compressed Fonts - ClanComp Family */
+/* Book (400) */
+@font-face {
+  font-family: "ClanComp";
+  src: url("/fonts/webfonts/ClanComp-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: condensed;
+  font-display: swap;
+}
+
+/* Compressed Fonts - ClanCompPro Family */
+/* Narrow Medium (500) */
+@font-face {
+  font-family: "ClanCompPro";
+  src: url("/fonts/webfonts/ClanCompPro-NarrowMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: condensed;
+  font-display: swap;
+}
+
+/* Small Caps Compressed Fonts - ClanScComp Family */
+/* Book (400) */
+@font-face {
+  font-family: "ClanScComp";
+  src: url("/fonts/webfonts/ClanScComp-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: condensed;
+  font-variant: small-caps;
+  font-display: swap;
+}
+
+/* Small Caps Compressed Fonts - ClanScCompPro Family */
+/* Narrow Medium (500) */
+@font-face {
+  font-family: "ClanScCompPro";
+  src: url("/fonts/webfonts/ClanScCompPro-NarrowMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: condensed;
+  font-variant: small-caps;
+  font-display: swap;
+}
+
+:root {
+  /* Navy blue theme for retro computer hardware store */
+  --background: oklch(0.78 0.02 220); /* Light blue-gray #b5c5d3 */
+  --foreground: oklch(0.22 0.02 220); /* Dark navy #1a2332 */
+  --card: oklch(0.32 0.03 220); /* Medium navy for cards #354a5f */
+  --card-foreground: oklch(0.98 0 0); /* White text on cards */
+  --popover: oklch(0.85 0.02 220); /* Lighter blue-gray */
+  --popover-foreground: oklch(0.22 0.02 220); /* Dark navy */
+  --primary: oklch(0.22 0.02 220); /* Dark navy primary #1a2332 */
+  --primary-foreground: oklch(0.98 0 0); /* White on primary */
+  --secondary: oklch(0.65 0.02 220); /* Mid blue-gray #a5b5c5 */
+  --secondary-foreground: oklch(0.22 0.02 220); /* Dark navy on secondary */
+  --muted: oklch(0.82 0.02 220); /* Light muted blue-gray #d0dae3 */
+  --muted-foreground: oklch(0.32 0.02 220); /* Muted text */
+  --accent: oklch(0.55 0.02 220); /* Accent blue-gray #8a9ba8 */
+  --accent-foreground: oklch(0.98 0 0); /* White on accent */
+  --destructive: oklch(0.577 0.245 27.325); /* Red for errors */
+  --destructive-foreground: oklch(0.985 0 0); /* White on red */
+  --border: oklch(0.55 0.02 220); /* Border color #8a9ba8 */
+  --input: oklch(0.82 0.02 220); /* Input background #d0dae3 */
+  --ring: oklch(0.32 0.03 220); /* Focus ring */
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  /* Custom Breakpoints - Additional responsive breakpoints */
+  --breakpoint-xs: 475px;
+  --breakpoint-2xl: 1536px;
+  
+  /* Set ClanWeb as primary sans font with system fallbacks */
+  --font-sans: "ClanWeb", "ClanPro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", "Consolas", "Monaco", "Courier New", monospace;
+  
+  /* Ensure ClanWeb is the default font family */
+  --font-family-sans: "ClanWeb", "ClanPro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  
+  /* Web font families - Available as Tailwind utilities */
+  --font-family-web: "ClanWeb", "ClanPro", sans-serif;
+  --font-family-web-pro: "ClanWebPro", "ClanPro", sans-serif;
+  --font-family-sc-web: "ClanScWeb", "ClanPro", sans-serif;
+  --font-family-sc-web-pro: "ClanScWebPro", "ClanPro", sans-serif;
+  --font-family-comp: "ClanComp", "ClanPro", sans-serif;
+  --font-family-comp-pro: "ClanCompPro", "ClanPro", sans-serif;
+  --font-family-sc-comp: "ClanScComp", "ClanPro", sans-serif;
+  --font-family-sc-comp-pro: "ClanScCompPro", "ClanPro", sans-serif;
+  
+  /* Custom Navy Colors - Tailwind v4 nested color syntax */
+  --color-navy: #042330;
+  --color-navy-dark: #2a3a4a;
+  --color-navy-medium: #354a5f;
+  
+  /* Custom Blue Colors - Tailwind v4 nested color syntax */
+  --color-blue-light: #b5c5d3;
+  --color-blue-mid: #97afbd;
+  --color-blue-muted: #d0dae3;
+  --color-blue-border: #8a9ba8;
+  --color-blue-text: #4a5a6a;
+  
+  /* Custom Max Width - Container (1440px) */
+  --max-width-container: 1440px;
+  
+  /* Font Sizes - Tailwind v4 format (values from tailwind.config.ts) */
+  /* These match the fontSize definitions in tailwind.config.ts */
+  /* Display */
+  --font-size-display-xl: 66px;
+  --font-size-display-lg: 56px;
+  --font-size-display-large: 59px;
+  --font-size-display-md: 44px;
+  --font-size-display-medium: 47px;
+  --font-size-display-small: 38px;
+  
+  /* Headline */
+  --font-size-headline-large: 34px;
+  --font-size-headline-medium: 30px;
+  --font-size-headline-small: 26px;
+  
+  /* Title */
+  --font-size-title-large: 24px;
+  --font-size-title-md: 22px;
+  --font-size-title-lg: 18px;
+  --font-size-title-medium: 18px;
+  --font-size-title-small: 16px;
+  
+  /* Label */
+  --font-size-label-large: 16px;
+  --font-size-label-medium: 14px;
+  --font-size-label-small: 13px;
+  
+  /* Body */
+  --font-size-body-lg: 20px;
+  --font-size-body-large: 18px;
+  --font-size-body-medium: 16px;
+  --font-size-body-small: 14px;
+  
+  /* Theme Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer utilities {
+  .max-w-container {
+    max-width: 1440px;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Product Card Responsive Constraints */
+  .product-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+  
+  /* Ensure products grid items don't get too narrow */
+  @media (min-width: 475px) and (max-width: 639px) {
+    .product-card {
+      min-width: 200px;
+    }
+  }
+  
+  @media (min-width: 640px) and (max-width: 767px) {
+    .product-card {
+      min-width: 250px;
+    }
+  }
+  
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .product-card {
+      min-width: 220px;
+    }
+  }
+  
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .product-card {
+      min-width: 240px;
+    }
+  }
+  
+  @media (min-width: 1280px) {
+    .product-card {
+      min-width: 200px;
+    }
+  }
+  
+  /* Font Size Utilities - Generated from tailwind.config.ts values */
+  /* Display */
+  .text-display-xl {
+    font-size: 66px;
+  }
+
+    
+  .text-display-large {
+    font-size: 59px;
+  }
+  
+  
+  .text-display-lg {
+    font-size: 56px;
+  }
+
+  .text-display-md {
+    font-size: 44px;
+  }
+  
+  .text-display-medium {
+    font-size: 47px;
+  }
+  
+  .text-display-small {
+    font-size: 38px;
+  }
+  
+  /* Headline */
+  .text-headline-large {
+    font-size: 34px;
+  }
+  
+  .text-headline-medium {
+    font-size: 30px;
+  }
+  
+  .text-headline-small {
+    font-size: 26px;
+  }
+  
+  /* Title */
+  .text-title-large {
+    font-size: 24px;
+  }
+  
+  .text-title-md {
+    font-size: 22px;
+  }
+  
+  .text-label-small {
+    font-size: 13px;
+  }
+  
+  /* Body */
+  .text-body-lg {
+    font-size: 20px;
+  }
+  
+  .text-body-large {
+    font-size: 18px;
+  }
+  
+  .text-body-medium {
+    font-size: 16px;
+  }
+  
+  .text-body-small {
+    font-size: 14px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: "ClanWeb", "ClanPro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Ensure all text elements use ClanWeb (webfonts) */
+  h1, h2, h3, h4, h5, h6, p, span, div, a, button, input, textarea, select, label, li, td, th {
+    font-family: "ClanWeb", "ClanPro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  
+  /* Custom Scrollbar Styles - Webkit (Chrome, Safari, Edge) */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #b5c5d3; /* blue-light */
+    border-radius: 6px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #8a9ba8; /* blue-border */
+    border-radius: 6px;
+    border: 2px solid #b5c5d3; /* blue-light */
+    transition: background 0.2s ease;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2a3a4a; /* navy-dark */
+  }
+  
+  ::-webkit-scrollbar-thumb:active {
+    background: #042330; /* navy */
+  }
+  
+  /* Custom Scrollbar Styles - Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #8a9ba8 #b5c5d3; /* thumb track */
+  }
+  
+  *::-webkit-scrollbar-corner {
+    background: #b5c5d3; /* blue-light */
+  }
+}
+
